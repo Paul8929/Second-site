@@ -1,0 +1,292 @@
+/* *{
+    border: 1px solid black;
+} */
+
+/* не використовувати width і margin для body */
+ body {
+    /* width: 100%; */
+    padding-top: 30px;
+    /* margin: 20px 50px; */
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+  }
+
+.button_menu{
+    width: 110px;
+    height: 46px;
+    border-color: #BCD0E5;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+}
+
+.button_menu_orange {
+    width: 110px;
+    height: 46px;
+    border-color: #FF9900;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    background-color: #FF9900;
+    color: white;
+    text-decoration: none;
+}
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+
+  .logo {
+    width: 30%;
+    display: inline-block;
+  }
+
+  .logo img {
+      width: 185px;
+      height: 32px;
+  }
+  
+  .menu__link {
+    text-decoration: none;
+  }
+
+  a {
+    text-decoration: none; 
+  }
+
+  .button_orange {
+    width: 175px;
+    height: 55px;
+    border-color: #FF9900;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: #FF9900;
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+}
+
+  .nav__wrapper {
+    width: 69%;
+    display: inline-block;
+  }
+
+  .navigation__button {
+    display: inline-block;
+    /* display: inherit; */
+  }
+
+.button__group {
+    display: inline-block;
+    /* display: inherit;*/ /*bere styl w batkiwskogo */
+  }
+
+  .nav__wrapper{
+    text-align: right;
+  }
+
+
+/*---banner---*/
+.banner{
+    height: 500px;
+    background: url(../img/happy_people.png) no-repeat;
+    background-position: right center;
+}
+
+.banner__title {
+    font-weight: bold;
+    width: 500px;
+    font-size: 44px;
+}
+
+.text__1{
+    width: 500px;
+    font-size: 18px;
+    color: #544837;
+}
+
+.video_watch {
+    color: #FF9900;
+}
+
+/*---banner__2---*/
+.banner__2 {
+    text-align: center;
+}
+
+.what_we_do__title {
+    font-size: 36px;
+    max-width: 485px;
+    margin: 0 auto 40px;
+}
+
+
+.gallery__item {
+    text-align: center;
+    width: 240px;
+    height: 178px;
+    display: inline-block;
+    margin: 25px;
+  }
+  
+  .gallery__item img{
+      margin: 0
+  }
+  /* .gallery__item img{
+    width: auto;
+    height: 178px;
+
+  } */
+  .gallery__item_text__1{
+    width: 240px;
+    font-size: 22px;
+}
+
+.gallery__item_text__2{
+    width: 240px;
+    font-size: 16px;
+    color: #544837;
+}
+
+.button_orange_center {
+    width: 175px;
+    height: 55px;
+    border-color: #FF9900;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: #FF9900;
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    text-align: center;
+}
+
+/*---banner__3---*/
+
+h3 {
+    font-size: 25px;
+}
+
+.banner__3{
+    height: auto;
+    background: url(../img/man_1.png) no-repeat;
+    background-position: right center;
+}
+
+
+/*---banner__4---*/
+
+ul.pm__list {
+    padding-left: 0;
+    list-style: none;
+    margin: 0;
+    /* text-align: center;     */
+  }
+
+  .pm_list_2 {
+    text-decoration: none;
+  }
+  
+  .container_2{
+    text-align: right;
+    background: url(../img/man_2.png) no-repeat;
+    background-position: left center;
+
+}
+
+.banner__4{
+    display: inline-block;
+    text-align: left;
+    height: 600px;
+    width: 500px;
+    /* margin-left: auto; */
+
+}
+
+.man_2{
+    display: inline-block;
+}
+
+
+/*---banner__5---*/
+.banner__5{
+    height: auto;
+    background: url(../img/man_3.png) no-repeat;
+    background-position: right center;
+}
+
+
+  ul.menu {
+    padding-left: 0;
+    list-style: none;
+    margin: 0;
+    text-align: center;
+  }
+
+  .menu__item {
+    display: inline-block;
+    margin: 0 20px;
+  }
+  
+
+  .menu__link {
+    text-decoration: none;
+    color: black;
+  }
+
+/*---footer---*/
+.container_3 {
+    border-top: 2px solid #BCD0E57F;
+}
+
+
+  .footer_section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 100px;
+    display: inline-block;
+    height: 300px;
+  }
+
+
+  .logo_footer{
+    width: 40%;
+    display: inline-block;
+  }
+
+  .logo_footer img {
+    margin-bottom: 100px;
+    width: 185px;
+    height: 32px;
+
+  }
+
+  ul.footer__nav{
+    list-style: none;
+    display: inline-block;
+  }
+
+  .footer_link {
+    text-decoration: none;
+    margin: 0 40px;
+    color: black;
+  }
+
+  .nav_wrapper_footer{
+    margin: 0 40px;
+    display: inline-block;
+  }
+
+  .button__group_footer {
+    width: 10%;
+    display: inline-block;
+  }
